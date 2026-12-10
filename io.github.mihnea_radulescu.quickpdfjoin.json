@@ -19,14 +19,14 @@
 		{
 			"type": "archive",
 			"only-arches": ["aarch64"],
-			"url": "https://github.com/mihnea-radulescu/quickpdfjoin/releases/download/1.2026.12.07/QuickPdfJoin_Linux_arm64_Flathub.tar.gz",
-			"sha256": "282e9b8d92ff6c07467aa26647bc30c05a262103c86d5b0da422d8c436b2be5e"
+			"url": "https://github.com/mihnea-radulescu/quickpdfjoin/releases/download/1.2026.12.11/QuickPdfJoin_Linux_arm64_Flathub.tar.gz",
+			"sha256": "70c6958ae4b8c3901f4de7d7bcfed6939f285c6fce7f0f7eb0d4e1e1f2b6446f"
 		},
 		{
 			"type": "archive",
 			"only-arches": ["x86_64"],
-			"url": "https://github.com/mihnea-radulescu/quickpdfjoin/releases/download/1.2026.12.07/QuickPdfJoin_Linux_x64_Flathub.tar.gz",
-			"sha256": "578f89c3093a38132ff94fc1823266d9962cdeb6346b1e7f6662ab6f0d4ebd4c"
+			"url": "https://github.com/mihnea-radulescu/quickpdfjoin/releases/download/1.2026.12.11/QuickPdfJoin_Linux_x64_Flathub.tar.gz",
+			"sha256": "2e828c39800d1fa500ca49b72260b9416396e443fe86ecf5e41f0c8f4fecffd0"
 		}
 	],
 	"build-commands": [
